@@ -177,6 +177,7 @@ message OfftrackExceededRule {
   // global penalty applied when the threshold is exceeded
   int32 global_penalty = 3;
   bool affects_skip_calc = 4; // if true, skip_calc_points will be reduced by this penalty
+  bool apply_heuristic = 5; // if true, apply heuristic adjustments for offtrack penalties
 }
 
 // this is used to support different rules per race grid
