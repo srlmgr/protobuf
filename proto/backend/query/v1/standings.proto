@@ -23,7 +23,17 @@ message Standing {
   uint32 event_id = 3;
   uint32 car_class_id = 4;
   backend.common.v1.StandingData data = 5;
-  repeated uint32 dropped_event_ids = 6;
+  SkipInfo skip_info = 6;
+}
+message SkipInfo {
+  uint32 total_points = 1;
+  repeated SkipInfoDetails details = 2;
+}
+
+message SkipInfoDetails {
+  uint32 event_id = 1;
+  uint32 event_no = 2;
+  uint32 points = 3;
 }
 
 enum StandingsType {
